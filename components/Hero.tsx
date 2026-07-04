@@ -1,144 +1,47 @@
-import {
-  ArrowRight,
-  BadgePercent,
-  Headphones,
-  ShieldCheck,
-  Truck,
-  Trophy,
-} from "lucide-react";
-
-const features = [
-  {
-    icon: Truck,
-    title: "Free Shipping",
-    description: "On all orders over $100",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Secure Payment",
-    description: "100% secure payment",
-  },
-  {
-    icon: Trophy,
-    title: "High Quality",
-    description: "Premium & Durable",
-  },
-  {
-    icon: Headphones,
-    title: "24/7 Support",
-    description: "Dedicated support",
-  },
-];
+import { CarouselOrientation } from "./Carousel";
+import { Button } from "@/components/ui/button";
+import Background from "@/components/Background";
 
 export default function Hero() {
   return (
-    <section className="mx-auto max-w-7xl rounded-[36px] bg-white p-5 md:p-8 lg:p-10">
-      <div className="grid gap-6 lg:grid-cols-[1.3fr_0.9fr_0.8fr]">
-        {/* Left */}
+    <section className="relative overflow-hidden">
+      {/* Background */}
+      <Background />
 
-        <div className="flex flex-col justify-center">
-          <h1 className="max-w-xl text-5xl font-bold leading-tight text-[#14211F] md:text-6xl lg:text-7xl">
-            Exquisite design combined with functionalities
-          </h1>
+      <div className=" relative z-10 mx-auto flex min-h-[70vh] max-w-7xl flex-col-reverse items-center gap-10 px-6 py-10 md:flex-row md:gap-16 md:px-8 md:py-16">
+        {/* Text */}
+        <div className="flex flex-1 flex-col justify-center gap-6 text-center md:gap-8 md:text-left">
+          <h2 className="text-3xl font-bold leading-tight text-gray-100 sm:text-4xl md:text-5xl lg:text-6xl">
+            What you{" "}
+            <span className="bg-linear-to-r from-pink-400 via-fuchsia-500 to-rose-400 bg-clip-text text-transparent">
+              Love
+            </span>{" "}
+            in One Store! ✨
+          </h2>
 
-          <p className="mt-8 max-w-lg text-lg leading-8 text-gray-500">
-            Pellentesque ullamcorper dignissim condimentum volutpat consequat
-            mauris nunc lacinia quis.
+          <p className="mx-auto max-w-lg text-base leading-7 text-stone-200 text-shadow-amber-200 sm:text-lg md:mx-0 md:leading-8 ">
+            From flawless wigs and fashion essentials to reliable cars, shop
+            products that match your lifestyle.
           </p>
 
-          <button className="mt-12 flex w-fit items-center gap-5 rounded-full bg-white px-6 py-4 shadow-lg transition hover:-translate-y-1">
-            <div className="flex -space-x-3">
-              <img
-                src="https://i.pravatar.cc/100?img=1"
-                className="h-10 w-10 rounded-full border-2 border-white"
-              />
+          <div className="flex flex-col gap-3 sm:flex-row sm:justify-center md:justify-start">
+            <Button className="rounded-full bg-pink-500 px-6 py-6 text-white hover:bg-pink-600">
+              Start Shopping
+            </Button>
 
-              <img
-                src="https://i.pravatar.cc/100?img=2"
-                className="h-10 w-10 rounded-full border-2 border-white"
-              />
-
-              <img
-                src="https://i.pravatar.cc/100?img=3"
-                className="h-10 w-10 rounded-full border-2 border-white"
-              />
-            </div>
-
-            <span className="font-medium text-gray-700">
-              Contact with our expert
-            </span>
-          </button>
-        </div>
-
-        {/* Center Card */}
-
-        <div className="relative overflow-hidden rounded-4xl bg-[#BAC3B5]">
-          <div className="absolute left-6 top-6 rounded-2xl bg-white p-5 shadow-xl">
-            <p className="font-semibold text-black">Wooden Chair</p>
-            <p className="mt-1 text-xl font-semibold text-green-700">$199</p>
-          </div>
-
-          <img
-            src="/images/chair-room.jpg"
-            alt=""
-            className="h-full w-full object-cover"
-          />
-        </div>
-
-        {/* Right */}
-
-        <div className="flex flex-col gap-6">
-          <div className="relative flex-1 overflow-hidden rounded-[32px] bg-[#DFECE9] p-6">
-            <div className="absolute left-6 top-6 rounded-2xl bg-white p-5 shadow-lg">
-              <p className="font-semibold">Pretium Elite</p>
-              <p className="mt-1 text-xl font-semibold text-green-700">$130</p>
-            </div>
-
-            <img
-              src="/images/chair.png"
-              alt=""
-              className="mx-auto mt-20 w-72"
-            />
-
-            <button className="absolute bottom-6 left-6 flex h-16 w-16 items-center justify-center rounded-full bg-white shadow-lg transition hover:scale-105">
-              <ArrowRight size={24} />
-            </button>
-          </div>
-
-          <div className="flex items-center gap-5 rounded-[28px] bg-gradient-to-br from-emerald-900 to-emerald-700 p-8 text-white">
-            <div className="rounded-2xl bg-white/10 p-4">
-              <BadgePercent size={30} />
-            </div>
-
-            <div>
-              <h2 className="text-3xl font-bold">25% OFF</h2>
-
-              <p className="mt-1 text-white/80">On your first order</p>
-
-              <button className="mt-4 flex items-center gap-2 font-semibold">
-                Shop Now
-                <ArrowRight size={18} />
-              </button>
-            </div>
+            <Button
+              variant="outline"
+              className="rounded-full border-pink-300 px-6 py-6 text-pink-600 hover:bg-pink-50"
+            >
+              Explore Collections
+            </Button>
           </div>
         </div>
-      </div>
 
-      {/* Bottom Features */}
-
-      <div className="mt-10 grid divide-y rounded-3xl border border-gray-200 bg-[#F6FAF9] md:grid-cols-2 md:divide-x md:divide-y-0 lg:grid-cols-4">
-        {features.map((item) => (
-          <div key={item.title} className="flex items-center gap-5 p-8">
-            <div className="rounded-full bg-white p-4 shadow">
-              <item.icon className="text-emerald-700" />
-            </div>
-
-            <div>
-              <h3 className="font-semibold">{item.title}</h3>
-              <p className="mt-1 text-sm text-gray-500">{item.description}</p>
-            </div>
-          </div>
-        ))}
+        {/* Carousel */}
+        <div className="w-full flex-1 md:max-w-xl">
+          <CarouselOrientation img="/car.jpg" />
+        </div>
       </div>
     </section>
   );
