@@ -7,6 +7,7 @@ import {
   ShoppingBag,
   ChevronDown,
 } from "lucide-react";
+import Link from "next/link";
 
 const Navbar = () => {
   return (
@@ -15,7 +16,10 @@ const Navbar = () => {
         {/* Logo chage to Adepa */}
         <div className="flex items-center gap-3">
           {/* <Armchair className="h-8 w-8 text-gray-800" strokeWidth={2} /> */}
-          <h1 className="text-3xl font-bold text-gray-900">Adepa'sHub</h1>
+          {/* <h1 className="text-3xl font-bold text-gray-900">Adepa'sHub</h1> */}
+          <Link href="/" className="text-2xl font-bold text-slate-900">
+            Adepa's <span className="text-pink-500">Hub</span>
+          </Link>
         </div>
 
         {/* Search */}

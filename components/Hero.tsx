@@ -1,6 +1,7 @@
 import { CarouselOrientation } from "./Carousel";
 import { Button } from "@/components/ui/button";
 import Background from "@/components/Background";
+import { HeroCarousel } from "./HeroCarousel";
 
 export default function Hero() {
   return (
@@ -8,7 +9,8 @@ export default function Hero() {
       {/* Background */}
       <Background />
 
-      <div className=" relative z-10 mx-auto flex min-h-[70vh] max-w-7xl flex-col-reverse items-center gap-10 px-6 py-10 md:flex-row md:gap-16 md:px-8 md:py-16">
+      {/* CHANGED: 'flex-col-reverse' to 'flex-col' so text stays on top on mobile, then 'md:flex-row' handles side-by-side desktop display */}
+      <div className="relative z-10 mx-auto flex min-h-[70vh] max-w-7xl flex-col items-center gap-10 px-6 py-10 md:flex-row md:gap-16 md:px-8 md:py-16">
         {/* Text */}
         <div className="flex flex-1 flex-col justify-center gap-6 text-center md:gap-8 md:text-left">
           <h2 className="text-3xl font-bold leading-tight text-gray-100 sm:text-4xl md:text-5xl lg:text-6xl">
@@ -40,7 +42,9 @@ export default function Hero() {
 
         {/* Carousel */}
         <div className="w-full flex-1 md:max-w-xl">
-          <CarouselOrientation img="/car.jpg" />
+          <HeroCarousel
+            images={["/bag.jpg", "/bag.jpg", "/bag.jpg", "/bag.jpg"]}
+          />
         </div>
       </div>
     </section>

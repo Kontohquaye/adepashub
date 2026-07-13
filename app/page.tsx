@@ -24,7 +24,6 @@ export default function Home() {
       <WhyShop />
       <Testimonials />
       <Newsletter />
-      <Footer />
     </div>
   );
 }

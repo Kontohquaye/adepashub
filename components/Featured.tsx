@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import AddToCartBtn from "./AddToCart";
+import Link from "next/link";
 
 const products = [
   {
@@ -65,19 +66,26 @@ export default function FeaturedProducts() {
             className="group overflow-hidden rounded-3xl border bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
           >
             <div className="relative aspect-square overflow-hidden">
-              <Image
-                src={product.image}
-                alt={product.name}
-                fill
-                className="object-cover transition duration-500 group-hover:scale-105"
-              />
+              <Link
+                href={`/products/${product.id}`}
+                className="absolute inset-0 z-10"
+              >
+                <Image
+                  src={product.image}
+                  alt={product.name}
+                  fill
+                  className="object-cover transition duration-500 group-hover:scale-105"
+                />
+              </Link>
             </div>
 
             <div className="space-y-4 p-5">
               <div>
-                <h3 className="text-lg font-semibold text-gray-900">
-                  {product.name}
-                </h3>
+                <Link href={`/products/${product.id}`}>
+                  <h3 className="text-lg font-semibold text-gray-900">
+                    {product.name}
+                  </h3>
+                </Link>
 
                 <p className="mt-1 text-xl font-bold text-pink-600">
                   {product.price}
