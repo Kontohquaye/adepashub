@@ -1,43 +1,17 @@
-import { BadgePercent, Clock3 } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { sanityFetch } from "@/sanity/lib/live";
+import { FLASH_SALE_PRODUCTS_QUERY } from "@/sanity/lib/queries/productQueries";
 
-export default function FlashSale() {
-  return (
-    <section className="bg-rose-50 py-16">
-      <div className="mx-auto max-w-7xl px-6">
-        <div className="mb-8 flex items-center gap-3">
-          <BadgePercent className="h-7 w-7 text-rose-500" />
-          <div>
-            <h2 className="text-3xl font-bold">Flash Sale</h2>
-            <p className="text-gray-600">
-              Limited-time deals you don't want to miss.
-            </p>
-          </div>
-        </div>
+import FlashSaleClient from "./FlashSaleClient";
 
-        <div className="rounded-3xl bg-white p-8 shadow-sm">
-          <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
-            <div>
-              <span className="rounded-full bg-rose-100 px-3 py-1 text-sm font-medium text-rose-600">
-                Up to 50% OFF
-              </span>
+import type { Product } from "@/lib/types/product";
 
-              <h3 className="mt-4 text-4xl font-bold">
-                Beauty & Fashion Deals
-              </h3>
+export default async function FlashSale() {
+  const { data } = await sanityFetch({
+    query: FLASH_SALE_PRODUCTS_QUERY,
+  });
 
-              <div className="mt-5 flex items-center gap-2 text-rose-500">
-                <Clock3 size={18} />
-                Ends in 08 : 24 : 12
-              </div>
-            </div>
+  const products = Array.isArray(data) ? (data as Product[]) : [];
+  // console.log(products);
 
-            <Button className="rounded-full bg-rose-500 hover:bg-rose-600">
-              Shop Sale
-            </Button>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
+  return <FlashSaleClient products={products} />;
 }

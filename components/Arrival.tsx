@@ -1,28 +1,16 @@
-import { Sparkles } from "lucide-react";
+import { sanityFetch } from "@/sanity/lib/live";
+import { NEW_ARRIVALS_QUERY } from "@/sanity/lib/queries/productQueries";
 
-export default function NewArrivals() {
-  return (
-    <section className="bg-pink-50 py-16">
-      <div className="mx-auto max-w-7xl px-6">
-        <div className="mb-10 flex items-center gap-3">
-          <Sparkles className="text-pink-500" />
-          <div>
-            <h2 className="text-3xl font-bold">New Arrivals</h2>
-            <p className="text-gray-600">New products added every week.</p>
-          </div>
-        </div>
+import NewArrivalsClient from "./NewArrivalsClient";
 
-        <div className="grid gap-6 md:grid-cols-4">
-          {[1, 2, 3, 4].map((item) => (
-            <div
-              key={item}
-              className="rounded-3xl bg-white p-8 shadow-sm transition hover:shadow-lg"
-            >
-              ✨ New Product {item}
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
+import type { Product } from "@/lib/types/product";
+
+export default async function NewArrivals() {
+  const { data } = await sanityFetch({
+    query: NEW_ARRIVALS_QUERY,
+  });
+
+  const products = Array.isArray(data) ? (data as Product[]) : [];
+
+  return <NewArrivalsClient products={products} />;
 }

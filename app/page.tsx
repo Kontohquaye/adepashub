@@ -1,8 +1,6 @@
 import NewArrivals from "@/components/Arrival";
-import { CarouselOrientation } from "@/components/Carousel";
 import FeaturedProducts from "@/components/Featured";
 import FlashSale from "@/components/FlashSale";
-import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
 import Navbar from "@/components/Navbar";
 import Newsletter from "@/components/Newsletter";
@@ -23,7 +21,7 @@ export default function Home() {
       <FeaturedProducts />
       <WhyShop />
       <Testimonials />
-      <Newsletter />
+      {/* <Newsletter /> */}
     </div>
   );
 }
