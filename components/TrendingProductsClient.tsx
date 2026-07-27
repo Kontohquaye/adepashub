@@ -36,7 +36,7 @@ export default function TrendingProductsClient({
         </div>
 
         <Link
-          href="/products"
+          href="/shop"
           className="hidden items-center gap-2 text-sm font-semibold text-pink-600 transition hover:text-pink-700 sm:flex"
         >
           View all

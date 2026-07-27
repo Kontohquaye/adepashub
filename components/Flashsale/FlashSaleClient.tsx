@@ -6,12 +6,12 @@ import Link from "next/link";
 
 import { ArrowRight, Clock3, Flame, ShoppingBag, Zap } from "lucide-react";
 
-import AddToCartBtn from "./AddToCart";
+import AddToCartBtn from "../AddToCart";
 
 import { urlFor } from "@/sanity/lib/image";
 
 import type { Product } from "@/lib/types/product";
-import { FlashCountdown } from "./Helper";
+import { FlashCountdown } from "../Helper";
 
 interface FlashSaleClientProps {
   products: Product[];

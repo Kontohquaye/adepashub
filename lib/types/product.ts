@@ -1,8 +1,12 @@
-// types/product.ts
+// lib/types/product.ts
+
+import type { PortableTextBlock } from "sanity";
+
+import type { Category } from "./category";
 
 export interface SanityImage {
-  asset?: {
-    _ref?: string;
+  asset: {
+    _ref: string;
   };
   alt?: string;
   crop?: unknown;
@@ -19,32 +23,48 @@ export interface ProductVariant {
   image?: SanityImage;
 }
 
-// export interface Product {
-//   _id: string;
-//   name: string;
-//   shortDescription?: string;
-//   price: number;
-//   compareAtPrice?: number;
-//   images?: SanityImage[];
-//   variants?: ProductVariant[];
-//   stock?: number;
-// }
 export interface ProductSlug {
   current: string;
 }
 
+export type ProductStatus = "draft" | "active" | "out_of_stock" | "archived";
+
 export interface Product {
   _id: string;
+
   name: string;
+
   slug: ProductSlug;
+
   shortDescription?: string;
+
+  description?: PortableTextBlock[];
+
   price: number;
+
   compareAtPrice?: number;
-  images?: SanityImage[];
+
+  images: SanityImage[];
+
+  category: Category;
+
+  sku?: string;
+
+  stock: number;
+
   variants?: ProductVariant[];
-  stock?: number;
+
+  isFlashSale: boolean;
+
   flashSaleEndsAt?: string;
-  isFlashSale?: boolean;
+
+  isTrending: boolean;
+
+  isFeatured: boolean;
+
+  status: ProductStatus;
+
+  publishedAt?: string;
 }
 
 export interface ProductPageProps {

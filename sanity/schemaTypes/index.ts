@@ -5,11 +5,17 @@ import { coupon } from "./documents/coupon";
 import { post } from "./documents/post";
 import { story } from "./documents/story";
 import { heroBanner } from "./documents/heroBanner";
-import {feed} from "./documents/feed"
+import { feed } from "./documents/feed";
+import { stats } from "./documents/stats";
+import { testimonial } from "./documents/testimonials";
 
 import { productVariant } from "./objects/productVariant";
 import { blockContent } from "./objects/blockContent";
 import { storySlide } from "./documents/storySlide";
+import { faq } from "./documents/faq";
+import { contact } from "./documents/contact";
+import { contactMessage } from "./documents/message";
+import { siteSettings } from "./documents/siteSettings";
 
 export const schema: { types: SchemaTypeDefinition[] } = {
   types: [
@@ -18,7 +24,13 @@ export const schema: { types: SchemaTypeDefinition[] } = {
     blockContent,
     storySlide,
     // Documents
+    testimonial,
+    faq,
+    contact,
     product,
+    stats,
+    siteSettings,
+    contactMessage,
     feed,
     category,
     coupon,

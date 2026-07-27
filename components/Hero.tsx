@@ -1,7 +1,7 @@
-import { CarouselOrientation } from "./Carousel";
 import { Button } from "@/components/ui/button";
 import Background from "@/components/Background";
 import { HeroCarousel } from "./HeroCarousel";
+import Link from "next/link";
 
 export default function Hero() {
   return (
@@ -27,16 +27,18 @@ export default function Hero() {
           </p>
 
           <div className="flex flex-col gap-3 sm:flex-row sm:justify-center md:justify-start">
-            <Button className="rounded-full bg-pink-500 px-6 py-6 text-white hover:bg-pink-600">
-              Start Shopping
-            </Button>
+            <Link href={"/shop"}>
+              <Button className="rounded-full bg-pink-500 px-6 py-6 text-white hover:bg-pink-600">
+                Start Shopping
+              </Button>
+            </Link>
 
-            <Button
+            {/* <Button
               variant="outline"
               className="rounded-full border-pink-300 px-6 py-6 text-pink-600 hover:bg-pink-50"
             >
               Explore Collections
-            </Button>
+            </Button> */}
           </div>
         </div>
 

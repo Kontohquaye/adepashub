@@ -3,7 +3,7 @@
 import { sanityFetch } from "@/sanity/lib/live";
 import { FEEDS_QUERY } from "@/sanity/lib/queries/feedQueries";
 
-import FeedPageClient from "@/components/FeedPageClient";
+import FeedPageClient from "@/components/Feed/FeedPageClient";
 import { Feed } from "@/lib/types/feed";
 
 export default async function FeedPage() {

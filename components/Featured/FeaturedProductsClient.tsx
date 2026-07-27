@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import AddToCartBtn from "./AddToCart";
+import AddToCartBtn from "../AddToCart";
 
 import { urlFor } from "@/sanity/lib/image";
 

@@ -3,7 +3,6 @@
 import { ShoppingCart } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-
 import { useCartStore } from "@/app/store/cartStore";
 
 import type { Product } from "@/lib/types/product";
@@ -14,11 +13,13 @@ interface Props {
 
 export default function AddToCartBtn({ product }: Props) {
   const addItem = useCartStore((state) => state.addItem);
-  console.log(product);
+
+  const outOfStock = (product.stock ?? 0) <= 0;
 
   return (
     <Button
-      className="w-full  h-12  "
+      disabled={outOfStock}
+      className="h-12 w-full disabled:cursor-not-allowed disabled:bg-gray-300 disabled:text-gray-500"
       onClick={() =>
         addItem({
           id: product._id,
@@ -31,7 +32,7 @@ export default function AddToCartBtn({ product }: Props) {
       }
     >
       <ShoppingCart className="mr-2 h-4 w-4" />
-      Add to Cart
+      {outOfStock ? "Out of Stock" : "Add to Cart"}
     </Button>
   );
 }

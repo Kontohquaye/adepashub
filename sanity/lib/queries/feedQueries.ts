@@ -18,3 +18,24 @@ export const FEEDS_QUERY = defineQuery(`
   }
 }
 `);
+
+export const FEED_QUERY = defineQuery(`
+*[
+  _type == "feed" &&
+  slug.current == $slug
+][0]{
+  _id,
+  title,
+  slug,
+  excerpt,
+  content,
+  publishedAt,
+  featured,
+  coverImage{
+    asset,
+    alt,
+    crop,
+    hotspot
+  }
+}
+`);
