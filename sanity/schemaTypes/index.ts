@@ -16,6 +16,7 @@ import { faq } from "./documents/faq";
 import { contact } from "./documents/contact";
 import { contactMessage } from "./documents/message";
 import { siteSettings } from "./documents/siteSettings";
+import { user } from "./documents/user";
 
 export const schema: { types: SchemaTypeDefinition[] } = {
   types: [
@@ -24,6 +25,7 @@ export const schema: { types: SchemaTypeDefinition[] } = {
     blockContent,
     storySlide,
     // Documents
+    user,
     testimonial,
     faq,
     contact,

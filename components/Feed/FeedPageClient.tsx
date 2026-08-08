@@ -7,7 +7,6 @@ import { Calendar, Sparkles } from "lucide-react";
 import { urlFor } from "@/sanity/lib/image";
 
 import type { Feed } from "@/lib/types/feed";
-import Navbar from "../Navbar";
 
 interface Props {
   feeds: Feed[];
@@ -16,7 +15,6 @@ interface Props {
 export default function FeedPageClient({ feeds }: Props) {
   return (
     <div>
-      <Navbar />
       <main className="mx-auto max-w-7xl px-6 py-16">
         <div className="text-center">
           <span className="rounded-full bg-pink-100 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-pink-600">

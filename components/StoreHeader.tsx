@@ -9,7 +9,7 @@ export default function StoreHeader() {
         </Link>
 
         <nav className="flex items-center gap-7 text-sm font-medium text-slate-600">
-          <Link href="/">Products</Link>
+          <Link href="/shop">Products</Link>
           <Link href="/orders">Orders</Link>
           <Link href="/cart" className="text-pink-500">
             Cart
