@@ -7,7 +7,7 @@ import AboutStats from "./AboutStats";
 import AboutCTA from "./AboutCTA";
 
 import type { Stat } from "@/lib/types/stat";
-import Navbar from "../Navbar";
+// import Navbar from "../Navbar";
 
 interface Props {
   stats: Stat[];
@@ -16,7 +16,7 @@ interface Props {
 export default function AboutPageClient({ stats }: Props) {
   return (
     <main>
-      <Navbar />
+      {/* <Navbar /> */}
       <AboutHero />
       <AboutStory />
       <AboutValues />

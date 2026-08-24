@@ -10,7 +10,7 @@ import OrderItems from "./OrderItems";
 import OrderSummary from "./OrderSummary";
 import PaymentMethods from "./PaymentMethods";
 import PaymentButton from "./PaymentButton";
-import Navbar from "./Navbar";
+// import Navbar from "./Navbar";
 
 export default function ReviewPageClient() {
   const router = useRouter();
@@ -31,7 +31,7 @@ export default function ReviewPageClient() {
 
   return (
     <div>
-      <Navbar />
+      {/* <Navbar /> */}
 
       <main className="mx-auto max-w-7xl px-6 py-12">
         <span className="rounded-full bg-pink-100 px-3 py-1 text-xs font-semibold text-pink-500">

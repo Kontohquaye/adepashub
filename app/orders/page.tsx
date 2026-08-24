@@ -1,4 +1,4 @@
-import StoreHeader from "@/components/StoreHeader";
+// import StoreHeader from "@/components/StoreHeader";
 
 const orders = [
   {
@@ -48,7 +48,7 @@ const orders = [
 export default function OrdersPage() {
   return (
     <>
-      <StoreHeader />
+      {/* <StoreHeader /> */}
 
       <main className="mx-auto max-w-7xl px-6 py-10">
         <span className="inline-flex rounded-full bg-pink-100 px-3 py-1 text-xs font-semibold text-pink-500">

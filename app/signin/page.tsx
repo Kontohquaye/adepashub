@@ -9,7 +9,7 @@ export default async function SignIn() {
     redirect("/");
   } else
     return (
-      <section className="flex min-h-screen items-center justify-center bg-gradient-to-br from-slate-50 via-white to-pink-50 px-6">
+      <section className="flex min-h-screen items-center justify-center bg-linear-to-br from-slate-50 via-white to-pink-50 px-6">
         <div className="grid w-full max-w-6xl overflow-hidden rounded-3xl border bg-white shadow-2xl lg:grid-cols-2">
           {/* Left Side */}
           <div className="hidden flex-col justify-between bg-slate-950 p-12 text-white lg:flex">

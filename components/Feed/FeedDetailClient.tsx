@@ -10,7 +10,7 @@ import { urlFor } from "@/sanity/lib/image";
 import type { Feed } from "@/lib/types/feed";
 
 import type { PortableTextComponents } from "next-sanity";
-import Navbar from "../Navbar";
+// import Navbar from "../Navbar";
 
 const components: PortableTextComponents = {
   block: {
@@ -48,7 +48,7 @@ interface Props {
 export default function FeedDetailClient({ feed }: Props) {
   return (
     <main>
-      <Navbar />
+      {/* <Navbar /> */}
       <section className="relative h-125 overflow-hidden">
         {feed.coverImage && (
           <Image

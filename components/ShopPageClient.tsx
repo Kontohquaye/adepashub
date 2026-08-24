@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 
-import Navbar from "./Navbar";
+// import Navbar from "./Navbar";
 import ProductGrid from "./ProductGrid";
 import ShopToolbar from "./ShopToolbar";
 
@@ -111,7 +111,7 @@ export default function ShopPageClient({ products }: Props) {
 
   return (
     <div>
-      <Navbar />
+      {/* <Navbar /> */}
 
       <main className="mx-auto max-w-7xl px-6 py-12">
         <span className="rounded-full bg-pink-100 px-3 py-1 text-xs font-semibold text-pink-500">

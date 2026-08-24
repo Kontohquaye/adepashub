@@ -4,6 +4,7 @@ import "./globals.css";
 import { SanityLive } from "@/sanity/lib/live";
 
 import Footer from "@/components/Footer";
+import Navbar from "@/components/Navbar";
 // import Navbar from "@/components/Navbar";
 
 const bricolage_Grotesque = Bricolage_Grotesque({
@@ -27,6 +28,7 @@ export default function RootLayout({
       className={`${bricolage_Grotesque.variable}  h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <Navbar />
         {children}
         <Footer />
         <SanityLive />

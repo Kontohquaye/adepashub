@@ -5,7 +5,7 @@ import { FEEDS_QUERY } from "@/sanity/lib/queries/feedQueries";
 
 import FeedPageClient from "@/components/Feed/FeedPageClient";
 import { Feed } from "@/lib/types/feed";
-import Navbar from "@/components/Navbar";
+// import Navbar from "@/components/Navbar";
 
 export default async function FeedPage() {
   const { data } = await sanityFetch({
@@ -14,7 +14,7 @@ export default async function FeedPage() {
   const feeds = (data ?? []) as Feed[];
   return (
     <div>
-      <Navbar />
+      {/* <Navbar /> */}
       <FeedPageClient feeds={feeds} />
     </div>
   );
