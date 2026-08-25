@@ -66,7 +66,7 @@ export default function NewArrivalsClient({
         </div>
 
         <Link
-          href="/products"
+          href="/shop"
           className="hidden items-center gap-2 text-sm font-semibold text-pink-600 sm:flex"
         >
           View all

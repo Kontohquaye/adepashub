@@ -1,4 +1,4 @@
-import Navbar from "@/components/Navbar";
+// import Navbar from "@/components/Navbar";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -13,9 +13,7 @@ export default function ProductLayout({
 }>) {
   return (
     <section>
-      <div>
-        <Navbar />
-      </div>
+      <div>{/* <Navbar /> */}</div>
       <div>{children}</div>
     </section>
   );
