@@ -32,15 +32,15 @@ export default async function OrderDetailsPage({
     });
 
   // Order doesn't exist
-  //   console.log(order);
-  //   if (!order) {
-  //     notFound();
-  //   }
+  // console.log(order);
+  if (!order) {
+    notFound();
+  }
 
   // Make sure this order belongs to the signed-in user
-  //   if (order.user?._id !== session.user.id) {
-  //     notFound();
-  //   }
+  if (order.user?._id !== session.user.id) {
+    notFound();
+  }
 
   return <OrderDetailsClient order={order} />;
 }

@@ -42,7 +42,7 @@ export default function FlashSaleClient({ products }: FlashSaleClientProps) {
         </div>
 
         <Link
-          href="/products"
+          href="/shop"
           className="hidden items-center gap-2 text-sm font-semibold text-red-600 sm:flex"
         >
           View all deals

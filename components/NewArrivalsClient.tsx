@@ -35,7 +35,7 @@ export default function NewArrivalsClient({
           </p>
 
           <Link
-            href="/products"
+            href="/shop"
             className="mt-6 inline-flex items-center gap-2 rounded-full bg-pink-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-pink-700"
           >
             Explore products
